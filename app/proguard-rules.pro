@@ -1,0 +1,9 @@
+-keepattributes *Annotation*, InnerClasses, Signature, Exception
+-keep class audio.glinki.fmradio.** { *; }
+-dontwarn javax.annotation.**
+-dontwarn org.codehaus.mojo.animal_sniffer.**
+-dontwarn okhttp3.internal.platform.**
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
+-keepclassmembers class kotlinx.serialization.** { *; }

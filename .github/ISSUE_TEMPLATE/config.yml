@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Station missing or wrong?
+    url: https://www.radio-browser.info
+    about: Station data comes from Radio Browser. Please add or fix it there.
