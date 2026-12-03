@@ -7,6 +7,7 @@
 **Internet radio for Android — tens of thousands of stations, one tuner dial.**
 Free, open source, no ads, no accounts, no tracking.
 
+[![CI](https://github.com/bezdess/radio-huba-android/actions/workflows/ci.yml/badge.svg)](https://github.com/bezdess/radio-huba-android/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/bezdess/radio-huba-android?color=ff4eb8&label=release)](https://github.com/bezdess/radio-huba-android/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/bezdess/radio-huba-android/total?color=3eefff)](https://github.com/bezdess/radio-huba-android/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)

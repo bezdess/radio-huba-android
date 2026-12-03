@@ -7,6 +7,7 @@
 **Интернет-радио для Android: десятки тысяч станций и одна ручка настройки.**
 Бесплатно, с открытым кодом, без рекламы, без аккаунтов и без слежки.
 
+[![CI](https://github.com/bezdess/radio-huba-android/actions/workflows/ci.yml/badge.svg)](https://github.com/bezdess/radio-huba-android/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/bezdess/radio-huba-android?color=ff4eb8&label=release)](https://github.com/bezdess/radio-huba-android/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
