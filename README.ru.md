@@ -13,7 +13,6 @@
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
 
 [**⬇ Скачать APK**](https://github.com/bezdess/radio-huba-android/releases/latest) ·
-[Веб-версия](https://radio.musicinfratechlive.life) ·
 [🇬🇧 English](README.md)
 
 <img src="docs/images/screenshots-overview.png" alt="Radio Huba: плеер (тёмная и светлая тема), список станций, карта стран" width="900" />
@@ -94,10 +93,6 @@ Radio Browser и к потокам станций, которые вы вклю�
 - Автор: **[glinki audio](https://github.com/bezdess)**.
 - Библиотеки, шрифты и данные карты: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - Radio Huba воспроизводит сторонние потоки; контент принадлежит вещателям.
-
-## Связанное
-
-- 🌐 **Веб-версия:** <https://radio.musicinfratechlive.life> (те же станции, прямо в браузере).
 
 ## Участие и лицензия
 

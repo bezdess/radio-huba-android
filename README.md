@@ -15,7 +15,6 @@ Free, open source, no ads, no accounts, no tracking.
 ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white)
 
 [**⬇ Download the APK**](https://github.com/bezdess/radio-huba-android/releases/latest) ·
-[Web version](https://radio.musicinfratechlive.life) ·
 [🇷🇺 Читать по-русски](README.ru.md)
 
 <img src="docs/images/screenshots-overview.png" alt="Radio Huba: player (dark and light), station list, country map" width="900" />
@@ -126,10 +125,6 @@ the radio streams you play. Details: [PRIVACY.md](PRIVACY.md).
   (AndroidX / Compose / Media3 / OkHttp - Apache-2.0; Cascadia Code and Liberation Sans - SIL OFL;
   Natural Earth - public domain).
 - Radio Huba plays third-party streams. Content belongs to the respective broadcasters.
-
-## Related
-
-- 🌐 **Web version** - <https://radio.musicinfratechlive.life> (same stations, in your browser).
 
 ## Contributing & license
 
