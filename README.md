@@ -4,7 +4,7 @@
 
 # Radio Huba
 
-**Internet radio for Android — tens of thousands of stations, one tuner dial.**
+**Internet radio for Android - tens of thousands of stations, one tuner dial.**
 Free, open source, no ads, no accounts, no tracking.
 
 [![CI](https://github.com/bezdess/radio-huba-android/actions/workflows/ci.yml/badge.svg)](https://github.com/bezdess/radio-huba-android/actions/workflows/ci.yml)
@@ -28,34 +28,34 @@ Free, open source, no ads, no accounts, no tracking.
 
 Most radio apps are either cluttered with ads or locked to a handful of curated stations.
 Radio Huba plugs straight into the open [Radio Browser](https://www.radio-browser.info) community
-database, so you can tune to practically any station on Earth — and it looks and feels like a small,
+database, so you can tune to practically any station on Earth - and it looks and feels like a small,
 tidy piece of hardware: a VU needle that really follows the audio, two live waveforms, a dB volume knob.
 
 ## Features
 
-- **Global station pool** — live data from the community-run Radio Browser API (automatic server
+- **Global station pool** - live data from the community-run Radio Browser API (automatic server
   discovery with fallback mirrors). Search by name, sort by votes, name, bitrate or trend.
-- **Genres that actually find music** — 19 chips: `FAV`, `ALL`, Jazz, Pop, Rock, **Electronic**, Ambient,
+- **Genres that actually find music** - 19 chips: `FAV`, `ALL`, Jazz, Pop, Rock, **Electronic**, Ambient,
   Classical, Hip-Hop, Metal, Folk, World, Reggae, Latin, Blues, Soul, Country, News, Talk.
   Each genre is a *union of many tags* (parallel queries, de-duplicated, cached). Electronic alone
   covers ambient, IDM, techno, house, trance, drum & bass, dubstep, synthwave, vaporwave, lounge
-  and more — about 3,300 unique stations in testing versus ~900 for the plain `electronic` tag.
+  and more - about 3,300 unique stations in testing versus ~900 for the plain `electronic` tag.
   SomaFM channels are recognised and filed under the right genre.
-- **Countries on a dot-map** — tap a country on the interactive world map, or pick it from the list with
+- **Countries on a dot-map** - tap a country on the interactive world map, or pick it from the list with
   live station counts.
-- **RANDOM** — one tap plays a random working station from anywhere in the world (a good way to find
+- **RANDOM** - one tap plays a random working station from anywhere in the world (a good way to find
   something new).
-- **Favourites (FAV)** — star a station; your list is stored on the device.
-- **Now playing** — station name, genre, country, bitrate and codec, plus the track title from the stream
+- **Favourites (FAV)** - star a station; your list is stored on the device.
+- **Now playing** - station name, genre, country, bitrate and codec, plus the track title from the stream
   (ICY metadata) when the broadcaster sends it.
-- **Real meters** — an analogue VU dial, left/right waveforms and L/R level bars driven by the audio that is
+- **Real meters** - an analogue VU dial, left/right waveforms and L/R level bars driven by the audio that is
   actually playing.
-- **Volume in dB** — a thin retro knob from −48 dB to 0 dB (default −6 dB).
-- **Background playback** — a media foreground service with a notification and lock-screen controls
+- **Volume in dB** - a thin retro knob from −48 dB to 0 dB (default −6 dB).
+- **Background playback** - a media foreground service with a notification and lock-screen controls
   (Media3 `MediaSession`); pauses when headphones are unplugged and respects audio focus. Plays MP3, AAC,
   Ogg, FLAC and HLS streams.
-- **Sleep timer** — Off / 15 / 30 / 45 / 60 / 90 minutes.
-- **Neon Ink theme** — dark and light, fuchsia and cyan on ink-blue, header colour shifts with the genre.
+- **Sleep timer** - Off / 15 / 30 / 45 / 60 / 90 minutes.
+- **Neon Ink theme** - dark and light, fuchsia and cyan on ink-blue, header colour shifts with the genre.
   The app remembers your last station, genre, country, sort order, volume and theme.
 
 ## Install
@@ -118,22 +118,22 @@ the radio streams you play. Details: [PRIVACY.md](PRIVACY.md).
 
 ## Credits
 
-- Station data: **[Radio Browser](https://www.radio-browser.info)** — thank you to its maintainers and every
+- Station data: **[Radio Browser](https://www.radio-browser.info)** - thank you to its maintainers and every
   contributor who adds and checks stations.
   If a station is missing or wrong, fix it there so every app benefits.
 - Built by **[glinki audio](https://github.com/bezdess)**.
 - Libraries, fonts and map data: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
-  (AndroidX / Compose / Media3 / OkHttp — Apache-2.0; Cascadia Code and Liberation Sans — SIL OFL;
-  Natural Earth — public domain).
+  (AndroidX / Compose / Media3 / OkHttp - Apache-2.0; Cascadia Code and Liberation Sans - SIL OFL;
+  Natural Earth - public domain).
 - Radio Huba plays third-party streams. Content belongs to the respective broadcasters.
 
 ## Related
 
-- 🌐 **Web version** — <https://radio.musicinfratechlive.life> (same stations, in your browser).
+- 🌐 **Web version** - <https://radio.musicinfratechlive.life> (same stations, in your browser).
 
 ## Contributing & license
 
-Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) and the
+Issues and pull requests are welcome - see [CONTRIBUTING.md](CONTRIBUTING.md) and the
 [changelog](CHANGELOG.md). Released under the [MIT License](LICENSE).
 
 > **Screenshots**: real renders of the app's own screens with sample station data, see

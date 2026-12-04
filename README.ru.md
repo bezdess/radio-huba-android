@@ -104,5 +104,5 @@ Radio Browser и к потокам станций, которые вы вклю�
 Issues и pull request приветствуются: [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md).
 Лицензия: [MIT](LICENSE).
 
-> **Скриншоты** — реальные кадры экранов самого приложения с демонстрационными данными станций,
+> **Скриншоты** - реальные кадры экранов самого приложения с демонстрационными данными станций,
 > см. [`tools/screenshots`](tools/screenshots/README.md).

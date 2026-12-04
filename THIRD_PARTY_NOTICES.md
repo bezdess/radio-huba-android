@@ -28,13 +28,13 @@ The Gradle wrapper (`gradle/wrapper/gradle-wrapper.jar`, Gradle 8.11.1) is Apach
 
 ## Data
 
-- **Radio Browser** (<https://www.radio-browser.info>) — the community-maintained,
+- **Radio Browser** (<https://www.radio-browser.info>) - the community-maintained,
   free and open station database the app queries at run time (station names,
   tags, countries, stream URLs, votes). The app uses the public HTTP API and
   identifies itself with a `User-Agent` header, as the API documentation asks.
   Station metadata is contributed by the community and the streams themselves
   belong to their respective broadcasters; Radio Huba hosts no audio.
-- **World map** (`app/src/main/assets/world-map.json`) — a dot-grid rasterisation of
+- **World map** (`app/src/main/assets/world-map.json`) - a dot-grid rasterisation of
   **Natural Earth** 110m land data, which is in the public domain
   (<https://www.naturalearthdata.com>).
 

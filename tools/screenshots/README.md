@@ -2,7 +2,7 @@
 
 The images in `docs/images/` are **real renders of the app's own Compose screens**
 (`PlayerScreen`, `StationsScreen`, `CountriesScreen`) produced on a build server with
-Robolectric + Roborazzi — no emulator or phone, and not hand-drawn mock-ups. The station names,
+Robolectric + Roborazzi - no emulator or phone, and not hand-drawn mock-ups. The station names,
 track title and country counts are **sample data** fed into the screens (the app itself fetches live
 data from Radio Browser at run time), and the system status bar is not part of the render.
 
